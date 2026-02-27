@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build artifacts
+build/
+dist/
+
+# Virtual environment
+.venv/
+
+# Generated QR codes
+out/
+qrcode.png
+
+# macOS
+.DS_Store

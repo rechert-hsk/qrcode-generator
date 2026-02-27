@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qr-logo-cli"
+version = "0.1.0"
+description = "CLI QR code generator with embedded logo PNG output."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "qrcode[pil]>=7.4.2",
+  "Pillow>=10.0.0",
+]
+
+[project.scripts]
+qr-logo = "qr_logo_cli.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+qr_logo_cli = ["logo.png"]
